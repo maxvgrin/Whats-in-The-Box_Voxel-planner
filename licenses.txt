@@ -1,0 +1,78 @@
+## Included assets
+
+### CAT12 MNI152NLin2009cAsym · T1 (1 mm)
+
+**McGill ICBM152 template licence**
+
+Copyright (C) 1993–2004 Louis Collins, McConnell Brain Imaging Centre, Montreal Neurological Institute, McGill University. ICBM152 nonlinear 2009c asymmetric, Fonov et al. (2009, 2011); CAT12 Template\_T1.nii.
+
+McGill ICBM152 2009 template page grants use, copying, modification and distribution without fee for any purpose, conditional on preserving the copyright notice; the authors disclaim warranties and liability. Full original terms: https://www.mcgill.ca/bic/icbm152-152-nonlinear-atlases-version-2009 (License section).
+
+### Neuromorphometrics
+
+**CC BY-NC** — INCLUDED — noncommercial use only
+
+Neuromorphometrics, Inc.; OASIS; MICCAI 2012 challenge.
+
+### AAL3
+
+**GNU GPL** — INCLUDED — noncommercial use only
+
+GIN (UMR5296), Bordeaux, France; Rolls et al.; CAT12 adaptation.
+
+### Harvard–Oxford subcortical (1 mm)
+
+**CC BY-SA 4.0** — INCLUDED
+
+Harvard Center for Morphometric Analysis; Harvard–Oxford contributors; FSL distribution.
+
+### Harvard–Oxford cortical, non-lateralized (1 mm)
+
+**CC BY-SA 4.0** — INCLUDED
+
+Harvard Center for Morphometric Analysis; Harvard–Oxford contributors; FSL distribution.
+
+### Tian Subcortex S4 7T
+
+**Melbourne Subcortex Atlas License** — INCLUDED
+
+Y. Tian, D. S. Margulies, M. Breakspear, A. Zalesky
+
+# CoBrA
+
+**CC BY-NC-SA 4.0** — INCLUDED — noncommercial only
+
+CoBrA Lab; Winterburn, Treadway, Entis, Amaral, Park and Tullo et al.; CAT12 adaptation.
+
+### Julich-Brain
+
+**CC BY-NC-SA 4.0** — INCLUDED — noncommercial only
+
+K. Amunts and Julich-Brain Atlas contributors; CAT12 adaptation (RRID:SCR\_023277).
+
+### Schaefer 100 parcels · 17 networks
+
+**MIT (CBIG upstream repository)** — INCLUDED
+
+Computational Brain Imaging Group (CBIG), Copyright (c) 2016; Schaefer et al.; CAT12 adaptation.
+
+### Schaefer 200 parcels · 17 networks
+
+**MIT (CBIG upstream repository)** — INCLUDED
+
+Computational Brain Imaging Group (CBIG), Copyright (c) 2016; Schaefer et al.; CAT12 adaptation.
+
+### Schaefer 400 parcels · 17 networks
+
+**MIT (CBIG upstream repository)** — INCLUDED
+
+Computational Brain Imaging Group (CBIG), Copyright (c) 2016; Schaefer et al.; CAT12 adaptation.
+
+### Schaefer 600 parcels · 17 networks
+
+**MIT (CBIG upstream repository)** — INCLUDED
+
+Computational Brain Imaging Group (CBIG), Copyright (c) 2016; Schaefer et al.; CAT12 adaptation.
+
+## 
+
